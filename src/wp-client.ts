@@ -61,7 +61,7 @@ export function parseProtocolVersion(
  * Local development TLD patterns that use self-signed certificates.
  * NODE_TLS_REJECT_UNAUTHORIZED is set to '0' automatically for these hosts.
  */
-const LOCAL_DEV_TLDS = [".test", ".local", ".localhost", ".internal", ".dev"];
+const LOCAL_DEV_TLDS = [".test", ".local", ".localhost", ".internal"];
 
 function isLocalDevUrl(urlString: string): boolean {
   try {
